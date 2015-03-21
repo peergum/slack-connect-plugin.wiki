@@ -1,1 +1,1 @@
-Plugin developed under Apache License.
+Plugin developed under the [Apache v2.0 License](https://www.apache.org/licenses/LICENSE-2.0.txt).
