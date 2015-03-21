@@ -1,7 +1,7 @@
 ---
 ## Version 1 ("Bee")
 
-### 1.1 (next)
+### Next: 1.1
 * Notifications customization
 * Output/logs/tests attachment to notifications
 * Build status queries
