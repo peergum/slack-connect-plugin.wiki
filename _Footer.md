@@ -1,0 +1,1 @@
+Plugin developed under Apache License.
