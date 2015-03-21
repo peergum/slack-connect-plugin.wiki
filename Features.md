@@ -1,18 +1,18 @@
 ---
-# "Bee" Release
+## Version 1 ("Bee")
 
-## To come (version 1.1)
+### 1.1 (next)
 * Notifications customization
 * Output/logs/tests attachment to notifications
 * Build status queries
 
-## In version 1.0
+### 1.0
 
-### Added into Slack Connect Plugin
+#### Added into Slack Connect Plugin
 * Test buttons patch and improvement
 * Return status for Publish() to track the state of notifications
 
-### From original Slack Plugin
+#### From original Slack Plugin
 * start notification
 * build status notifications (failed, successful, aborted, back to normal)
 * commits list
