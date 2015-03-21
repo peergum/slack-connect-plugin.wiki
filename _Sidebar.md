@@ -1,4 +1,4 @@
-* [Home](/)
+* [Home]()
 * [Features](features)
-* [Quick Doc](doc)
+* [Quick Doc](quick-doc)
 * [FAQ](faq)
