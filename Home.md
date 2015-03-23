@@ -4,7 +4,7 @@ The *Slack Connect Plugin* is a fork of the [Jenkins Slack Plugin](http://github
 
 The *Slack Connect Plugin* is still an individual effort, so far (you're welcome to join), and it will take some time before we get there, but I don't intend to patch the other repository so you'll probably have to decide about one or the other.
 
-If you need help, check the Quick Documentation and FAQ on the right.
+If you need help, check the [Quick Documentation](Quick-Documentation) and [FAQ](FAQ) on the right.
 
 Cheers,
 Phil.
