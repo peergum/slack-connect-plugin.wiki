@@ -1,1 +1,5 @@
-#To do
+# User documentation
+See [Jenkins instructions](user-documentation)
+
+# Developer documentation
+See [Maven instructions](dev-documentation)
