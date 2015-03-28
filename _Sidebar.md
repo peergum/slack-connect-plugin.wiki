@@ -1,4 +1,5 @@
 * [Home](home)
+* [Current Status](current-status)
 * [Features](features)
 * [Quick Documentation](quick-documentation)
 * [FAQ](faq)
