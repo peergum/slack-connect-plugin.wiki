@@ -1,0 +1,6 @@
+### March 28th, 2015
+I'm having a hard time understanding how to integrate a plugin to the core of Jenkins, so that the plugin can be called when Jenkins starts, connect to Slack's messaging system, and take any required action based on "commands" in one (or more) Slack channel.
+
+I'm taking a look at other IM plugins, to see how they interact with Jenkins, and based on that I may decide to redo the slack plugin from scratch, instead of trying to add up to it. I believe most of the features that were developed in the official slack-plugin already exist in other IM plugins, so I don't really see the benefit of having them developed differently - and possibly less efficiently.
+
+I'll keep this page up-to-date with my investigations, but I may also keep this aside for a bit since I have to work on projects that mean more in terms of business to me than this. In the meantime, feel free to mention any issue or to use the official slack plugin instead - although I don't feel anyone is doing much there...
